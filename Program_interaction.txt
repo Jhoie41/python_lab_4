@@ -1,0 +1,67 @@
+1. Basic_function.py
+
+Enter your name: Joy
+Hello, Joy! Welcome!
+
+Enter your name: 
+Hello, Welcome!
+
+-----Add number-----
+The sum of 5 and 6 is 11
+
+------even number----
+5 is odd: False
+6 is even: True
+
+
+2. Calc_with_function.py
+
+Enter the first number: 8
+Enter the second number: 9
+Enter an operator(+,-,* or /): *
+The result is: 72.0
+
+Enter the first number: 9
+Enter the second number: 0
+Enter an operator(+,-,* or /): /
+The result is: Error: cannot divide by zero
+
+Enter the first number: 7
+Enter the second number: 8
+Enter an operator(+,-,* or /): &
+The result is: Error: invalid operation
+
+
+3.Tuples_dict.py
+
+The first month is January
+The last month is December
+Tuples are immutable, Error: Tuple object does not support item assignment
+
+ ----- Student Record -----
+The new student dictionary is: {'Adam': '75', 'Beauty': '50', 'Clara': '66', 'Damon': '33', 'Evan': '90', 'Dali': '88'}
+The updated student dictionary is: {'Adam': '75', 'Beauty': '80', 'Clara': '66', 'Damon': '33', 'Evan': '90', 'Dali': '88'}
+Adam: 75
+Beauty: 80
+Clara: 66
+Damon: 33
+Evan: 90
+Dali: 88
+
+
+4. Data_processing.py
+
+The average of (90, 89, 77, 66) is 80.5
+The average grade for Maths is 66.75
+The average grade for Science is 56.4
+The average grade for History is 80.0
+Error: Grade tuple is empty
+The average grade for English could not be calculated.
+
+
+5. Exception_demo.py
+
+The result is  3.0
+Error: Cannot divide by zero
+Division operation completed
+An unexpected error occured: invalid literal for int() with base 10: 'hello'
